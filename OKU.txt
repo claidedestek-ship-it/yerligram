@@ -1,0 +1,18 @@
+YERLİGRAM 12
+
+KURULUM (tek adım)
+1. Bu zip'i aç (klasöre çıkar).
+2. Netlify'da sitene gir → "Deploys" → klasörü oradaki sürükle-bırak alanına bırak.
+Hepsi bu. Veritabanı ayarları zaten yapıldı; başka dosya değiştirmen gerekmiyor.
+
+Eski sürüm gerekirse: Netlify → Deploys → eski yayını seç → "Publish deploy".
+
+İLK AÇILIŞ
+Telefonda eski görünüm kalırsa uygulamayı kapatıp bir kez daha aç (uygulama önbelleği yenilenir).
+
+YÖNETİCİ PANELİ
+Onaylanan yöneticiler panele sabit yönetici şifresiyle girer (Google ile girenler de).
+5 yanlış denemede 15 dakika kilitlenir.
+
+FONTLAR
+Momo Signature, Momo Trust Display, Google Sans Flex (SIL Open Font License, fonts/LISANS.txt).
